@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import Image from "next/image";
+import Navbar from "@/components/Navbar";
 
 import "./globals.css";
 
@@ -70,47 +71,7 @@ export default function RootLayout({
         </div>
 
         {/* Sticky Navigation Header */}
-        <header className="site-header">
-          <div className="navbar">
-            <Link href="/" className="brand">
-              <Image
-                src="/tradecy-logo.png"
-                alt="Tradecy Inc. — Home Renovations in London, Ontario"
-                width={160}
-                height={48}
-                priority
-                className="brand-logo"
-              />
-            </Link>
-
-            <nav className="nav-links">
-              <Link href="/">Home</Link>
-
-              <div className="nav-dropdown">
-                <Link href="/services" className="nav-dropdown-trigger">
-                Services <span className="nav-arrow" aria-hidden="true">▾</span>
-                </Link>
-                <div className="nav-dropdown-menu">
-                  <Link href="/services/kitchen">Kitchen</Link>
-                  <Link href="/services/bathroom">Bathroom</Link>
-                  <Link href="/services/basement">Basement</Link>
-                  <Link href="/services/laundry">Laundry</Link>
-                  <Link href="/services/handyman">Handyman</Link>
-                  <Link href="/services/painting">Painting</Link>
-                  <Link href="/services/decks-fences">Decks & Fences</Link>
-                </div>
-              </div>
-
-              <Link href="/projects">Projects</Link>
-              <Link href="/about">About</Link>
-              <Link href="/blog">Blog</Link>
-            </nav>
-
-            {/* <a href="tel:+12262245070" className="btn-primary">
-              226-224-5070
-            </a> */}
-          </div>
-        </header>
+        <Navbar />
 
         {/* Main Page Content */}
         <main className="main-content">{children}</main>
