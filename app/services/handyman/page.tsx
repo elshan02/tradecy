@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-
 import ServiceReviews, { type ManualReview } from "@/components/ServiceReviews";
 
 export const metadata: Metadata = {
-  title: "Handyman services in London, Ontario",
+  title: "Handyman Services & Home Repairs in London, Ontario",
   description:
-    "Upgrade your home with custom handyman renovations in London, ON. Tradecy Inc. handles layout design, cabinetry, countertops, lighting, and flooring.",
+    "Dependable handyman services and home repairs in London, ON by Tradecy Inc. Drywall patching, baseboards, door framing, water-damage repairs, fixtures, and trim carpentry.",
   alternates: {
     canonical: "/services/handyman",
   },
@@ -17,7 +16,7 @@ const handymanReviews: ManualReview[] = [
     author: "Fadi Obeid",
     date: "Google Review",
     rating: 5,
-    text: "We hired Asir to install curtain rods and blinds in our living room, and he did an excellent job. He was punctual, professional, and very detail-oriented. He also helped with some minor touch-ups in our powder room and assisted with hanging artwork, making sure everything was properly aligned and secure. His work was efficient, clean, and done with care. We really appreciated his helpful attitude and willingness to go the extra mile. Highly recommend Asir for any home installation or handyman work."
+    text: "We hired Asir to install curtain rods and blinds in our living room, and he did an excellent job. He was punctual, professional, and very detail-oriented. He also helped with some minor touch-ups in our powder room and assisted with hanging artwork, making sure everything was properly aligned and secure. His work was efficient, clean, and done with care. We really appreciated his helpful attitude and willingness to go the extra mile. Highly recommend Asir for any home installation or handyman work.",
   },
   {
     author: "Falonne Ntelo",
@@ -36,15 +35,14 @@ const handymanReviews: ManualReview[] = [
     date: "Google Review",
     rating: 5,
     text: "Their work is excellent and professional, and I am completely satisfied with entrusting them with the TV installation.",
-  }
-  
+  },
 ];
 
 const HandymanSchemaJsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Handyman Services in London, Ontario",
-  serviceType: "Handyman Services",
+  serviceType: "Handyman & Home Repair Services",
   provider: {
     "@type": "HomeAndConstructionBusiness",
     name: "Tradecy Inc.",
@@ -56,34 +54,32 @@ const HandymanSchemaJsonLd = {
     name: "London, Ontario",
   },
   description:
-    "Custom handyman projects in London, Ontario including layout redesign, custom cabinetry, quartz countertops, islands, tile backsplashes, plumbing, and lighting.",
+    "Reliable handyman services in London, Ontario including drywall repair, baseboard and trim replacement, door framing, caulking, light fixtures, and general home maintenance.",
 };
 
 export default function HandymanPage() {
   return (
     <section className="section">
-      {/* Renders the JSON-LD structured data in the HTML for Googlebot */}
-      <script 
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify(HandymanSchemaJsonLd),
-      }}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(HandymanSchemaJsonLd),
+        }}
       />
       <div className="container">
-        {/* 1. SEO Header & Intro */}
         <header>
-          <span className="eyebrow">Handyman — London, ON</span>
+          <span className="eyebrow">Handyman &amp; Home Repairs — London, ON</span>
           <h1 className="page-title">
-            Custom Handyman Projects in London, Ontario
+            Reliable Handyman Services in London, Ontario
           </h1>
           <p className="lead-text">
-            Tradecy Inc. designs and builds custom handyman projects across London,
-            Ontario—from open-concept wall removals and custom cabinetry to
-            quartz countertops, tile backsplashes, islands, and lighting.
+            Need smaller home repairs done right the first time? Tradecy Inc.
+            handles drywall patching, water-damage framing and baseboard
+            replacement, interior door adjustments, trim carpentry, caulking,
+            and fixture installations across London, Ontario.
           </p>
         </header>
 
-        {/* 2. Handyman Photo Gallery Skeleton */}
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Handyman Project Gallery</h2>
           <div className="grid-3">
@@ -95,10 +91,9 @@ export default function HandymanPage() {
           </div>
         </div>
 
-        {/* 3. Imported Handyman Reviews Placeholder */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">
-            What London, Ontario Homeowners Say About Our Handyman Projects
+            What London, Ontario Homeowners Say About Our Handyman Services
           </h2>
           <ServiceReviews
             reviews={handymanReviews}
@@ -106,14 +101,13 @@ export default function HandymanPage() {
           />
         </div>
 
-        {/* 4. CTA Banner */}
         <div className="cta-banner">
           <div>
             <h2 className="card-title" style={{ color: "#ffffff" }}>
-              Planning a Handyman Project in London, ON?
+              Need a Handyman in London, ON?
             </h2>
             <p className="card-text" style={{ color: "#cbd5e1" }}>
-              Contact Tradecy Inc. at 226-224-5070 for a free consultation.
+              Contact Tradecy Inc. at 226-224-5070 for a free estimate.
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">

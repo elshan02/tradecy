@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Home Renovation Portfolio in London, ON",
   description:
-    "View recent kitchen, bathroom, basement, residential, and commercial renovation projects completed across London, Ontario by Tradecy Inc.",
+    "View recent kitchen, bathroom, basement, laundry room, painting, handyman, and deck renovation projects completed across London, Ontario by Tradecy Inc.",
   alternates: {
     canonical: "/projects",
   },
@@ -14,10 +14,10 @@ const CATEGORIES = [
   { title: "Kitchen Projects", href: "/services/kitchen" },
   { title: "Bathroom Projects", href: "/services/bathroom" },
   { title: "Basement Projects", href: "/services/basement" },
-  { title: "Laundry Projects", href: "/services/laundry" },
-  { title: "Handyman Services", href: "/services/handyman" },
+  { title: "Laundry Room Projects", href: "/services/laundry" },
+  { title: "Handyman Projects", href: "/services/handyman" },
   { title: "Painting Projects", href: "/services/painting" },
-  { title: "Decks & Fences", href: "/services/decks-fences" },
+  { title: "Decks & Fences Projects", href: "/services/decks-fences" },
 ];
 
 export default function ProjectsPage() {
