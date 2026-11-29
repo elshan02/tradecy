@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import GoogleReviews from "@/components/GoogleReviews";
+import QuoteForm from "@/components/QuoteForm";
 
 const SERVICES = [
   {
@@ -81,7 +82,7 @@ export default function HomePage() {
               Serving London, Byron, Masonville, Oakridge &amp; St. Thomas.
             </p>
 
-            <form className="quote-form" style={{ marginTop: "18px" }}>
+            {/* <form className="quote-form" style={{ marginTop: "18px" }}>
               <input
                 type="text"
                 name="name"
@@ -121,7 +122,7 @@ export default function HomePage() {
                 </option>
                 <option value="Decks & Fences">Decks &amp; Fences</option>
               </select> */}
-              <textarea
+              {/* <textarea
                 name="message"
                 rows={3}
                 placeholder="Briefly describe your project..."
@@ -130,7 +131,8 @@ export default function HomePage() {
               <button type="submit" className="btn-primary full-span">
                 Request Free Quote
               </button>
-            </form>
+            </form> */} 
+            <QuoteForm />
           </div>
         </div>
       </section>
@@ -186,7 +188,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. Contact / Quote Form */}
-      <section id="contact" className="section-dark">
+      {/* <section id="contact" className="section-dark">
         <div className="container-narrow">
           <h2 className="section-title">Request a Free Renovation Quote</h2>
           <form className="quote-form">
@@ -229,7 +231,7 @@ export default function HomePage() {
             </button>
           </form>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 }
