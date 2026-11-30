@@ -114,7 +114,7 @@ export default function RootLayout({
           </div>
 
           <div className="footer-bottom">
-            © {new Date().getFullYear()} Tradecy Inc. All rights reserved. London, Ontario.
+            © 2026 Tradecy Inc. All rights reserved. London, Ontario.
           </div>
         </footer>
       </body>

@@ -1,101 +1,132 @@
-import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "next/link";
+import GoogleReviews from "@/components/GoogleReviews";
+import QuoteForm from "@/components/QuoteForm";
 
-export const metadata: Metadata = {
-  title: "Home Renovation Services in London, ON",
-  description:
-    "Explore residential and commercial renovation services in London, Ontario: bathroom, kitchen, basement, full home, commercial, painting, and decks & fences.",
-  alternates: {
-    canonical: "/services",
-  },
-};
-
-const ALL_SERVICES = [
+const SERVICES = [
   {
-    id: "bathroom",
-    title: "Bathroom Renovations",
-    href: "/services/bathroom",
-    summary:
-      "Walk-in showers, waterproof tile systems, freestanding tubs, vanities, and heated floors.",
-  },
-  {
-    id: "kitchen",
     title: "Kitchen Renovations",
     href: "/services/kitchen",
-    summary:
-      "Open-concept wall removals, custom cabinetry, quartz countertops, islands, and tile backsplashes.",
+    description:
+      "Open-concept kitchen remodeling, custom cabinetry, quartz countertops, islands, and backsplashes.",
   },
   {
-    id: "basement",
+    title: "Bathroom Renovations",
+    href: "/services/bathroom",
+    description:
+      "Walk-in glass showers, waterproof tile work, freestanding tubs, and modern vanities in London, ON.",
+  },
+  {
     title: "Basement Renovations",
     href: "/services/basement",
-    summary:
-      "Basement finishing, family rec rooms, extra bedrooms, 3-piece bathrooms, and legal suites.",
+    description:
+      "Finished family rec rooms, extra bedrooms, 3-piece bathrooms, wet bars, and legal secondary suites.",
   },
   {
-    id: "laundry",
-    title: "Laundry Renovations",
+    title: "Laundry Room Renovations",
     href: "/services/laundry",
-    summary:
-      "Custom laundry room renovations in London, Ontario including cabinetry, countertops, sinks, and lighting.",
+    description:
+      "Custom storage cabinetry, folding counters, utility sinks, waterproof flooring, and mudroom built-ins.",
   },
   {
-    id: "handyman",
     title: "Handyman Services",
     href: "/services/handyman",
-    summary:
-      "Custom handyman projects in London, Ontario including layout redesign, custom cabinetry, quartz countertops, islands, tile backsplashes, plumbing, and lighting.",
+    description:
+      "Drywall repairs, baseboards and trim, door framing, TV mounting, fixtures, and general home repairs.",
   },
-  // {
-  //   id: "commercial",
-  //   title: "Commercial Renovations",
-  //   href: "/commercial",
-  //   summary:
-  //     "Retail fit-outs, office build-outs, steel-stud framing, acoustic ceilings, and washrooms.",
-  // },
   {
-    id: "painting",
     title: "Interior & Exterior Painting",
     href: "/services/painting",
-    summary:
-      "Wall, ceiling, trim, and door painting, drywall patching, cabinet spraying, and exterior staining.",
+    description:
+      "Drywall prep, wall and ceiling painting, trim and door spraying, cabinet refinishing, and staining.",
   },
   {
-    id: "decks-fences",
     title: "Decks & Fences",
     href: "/services/decks-fences",
-    summary:
-      "Custom pressure-treated, cedar, and composite decks, pergolas, and privacy fences in London, ON.",
+    description:
+      "Custom wood and composite decks, pergolas, porch rebuilds, and privacy fences in London, ON.",
   },
 ];
 
-export default function ServicesPage() {
+export default function HomePage() {
   return (
-    <section className="section">
-      <div className="container">
-        <span className="eyebrow">What We Do</span>
-        <h1 className="page-title">
-          Home &amp; Commercial Renovation Services in London, Ontario
-        </h1>
-        <p className="lead-text">
-          Tradecy Inc. provides complete design, build, and remodeling services
-          for homeowners and businesses across London, ON.
-        </p>
+    <div>
+      {/* 1. Hero Section with Free Quote Form */}
+      <section id="free-estimate" className="hero">
+        <div className="container hero-grid">
+          <div className="hero-content">
+            <span className="eyebrow">
+              ★ 4.9 Rated Contractor • London, Ontario
+            </span>
+            <h1 className="page-title">
+              Home Renovations &amp; General Contracting in London, Ontario
+            </h1>
+            <p className="lead-text">
+              Tradecy Inc. designs, builds, and renovates custom kitchens,
+              bathrooms, finished basements, laundry rooms, decks, and home
+              upgrades across London, ON.
+            </p>
+          </div>
 
-        <div className="grid-2">
-          {ALL_SERVICES.map((service) => (
-            <div key={service.id} id={service.id} className="card">
-              <div>
-                <h2 className="card-title">{service.title}</h2>
-                <p className="card-text">{service.summary}</p>
-              </div>
-              <Link href={service.href} className="card-link">
-                View More →
-              </Link>
-            </div>
-          ))}
+          <div className="hero-form-card">
+            <h2 className="hero-form-title">Get a Free Renovation Quote</h2>
+            <p className="hero-form-subtitle">
+              Serving London, Byron, Masonville, Oakridge &amp; St. Thomas.
+            </p>
+            <QuoteForm />
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      {/* 2. Services Overview Grid */}
+      <section className="section">
+        <div className="container">
+          <h2 className="section-title">Our Renovation Services in London, ON</h2>
+          <div className="grid-3">
+            {SERVICES.map((service) => (
+              <div key={service.title} className="card">
+                <div>
+                  <h3 className="card-title">{service.title}</h3>
+                  <p className="card-text">{service.description}</p>
+                </div>
+                <Link href={service.href} className="card-link">
+                  View More →
+                </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Our Mission Section */}
+      <section className="section-alt">
+        <div className="container-narrow">
+          <h2 className="section-title">Our Mission</h2>
+          <p className="lead-text">
+            Tradecy Inc. is a full-service design, build, and renovation
+            contractor serving London, Ontario and surrounding communities
+            including Byron, Masonville, Oakridge, Wortley Village, Hyde Park,
+            and St. Thomas. From initial design and building permits to framing
+            and finishing, we manage every stage of your remodel.
+          </p>
+        </div>
+      </section>
+
+      {/* 4. Imported Google Reviews (Live via Google Places API) */}
+      <section id="google-reviews" className="section">
+        <div className="container">
+          <h2 className="section-title">Read Our Rave Reviews</h2>
+          <Suspense
+            fallback={
+              <div className="reviews-placeholder">
+                Loading Google reviews...
+              </div>
+            }
+          >
+            <GoogleReviews />
+          </Suspense>
+        </div>
+      </section>
+    </div>
   );
 }
