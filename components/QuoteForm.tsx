@@ -116,7 +116,7 @@ export default function QuoteForm() {
         inputMode="numeric"
         value={phone}
         onChange={handlePhoneChange}
-        placeholder="Phone (e.g. 226-555-0199) *"
+        placeholder="Phone *"
         required
         aria-invalid={Boolean(phoneError)}
         className="form-input"
@@ -132,8 +132,7 @@ export default function QuoteForm() {
       <input
         type="text"
         name="postalCode"
-        placeholder="Postal Code (e.g. N6G 0L7) *"
-        required
+        placeholder="Postal Code"
         className="form-input"
       />
 
@@ -141,6 +140,7 @@ export default function QuoteForm() {
         name="message"
         rows={3}
         placeholder="Briefly describe your project..."
+        required
         className="form-textarea full-span"
       />
 

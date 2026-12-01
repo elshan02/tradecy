@@ -381,7 +381,14 @@ a {
    ========================================================================== */
 
 .hero-modern {
-  background: radial-gradient(circle at top right, #fff1ef 0%, #ffffff 50%, #f5f7fb 100%);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.94) 0%,
+      rgba(255, 255, 255, 0.84) 52%,
+      rgba(3, 19, 67, 0.35) 100%
+    ),
+    url("/hero-bg.jpg") center / cover no-repeat;
   padding: 72px 0 80px;
   border-bottom: 1px solid var(--border-color);
 }
