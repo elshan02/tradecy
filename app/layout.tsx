@@ -64,10 +64,36 @@ export default function RootLayout({
         />
 
         {/* Top Announcement Banner */}
-        <div className="top-bar">
-          Serving London, Ontario &amp; Surrounding Areas |{" "}
-          <a href="tel:+12262245070">Call 226-224-5070 for a Free Quote</a>
-        </div>
+          <div
+            className="top-bar"
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              flexWrap: "wrap",
+              gap: "8px",
+            }}
+          >
+            <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
+              <svg
+                width="20"
+                height="12"
+                viewBox="0 0 24 12"
+                aria-label="Canadian Flag"
+                role="img"
+                style={{ borderRadius: "2px", flexShrink: 0 }}
+              >
+                <rect width="24" height="12" fill="#ffffff" />
+                <rect width="6" height="12" fill="#d80621" />
+                <rect x="18" width="6" height="12" fill="#d80621" />
+                <path
+                  d="M12 1.6l.85 2.4 1.35-.6-.45 1.85 1.65-.4-.55 1.05 1.15.45-1.55 1.35.3.7-2.25-.25v2.25h-1V8.15l-2.25.25.3-.7L8 6.35l1.15-.45-.55-1.05 1.65.4-.45-1.85 1.35.6L12 1.6z"
+                  fill="#d80621"
+                />
+              </svg>
+              <span>Proudly Canadian Owned &amp; Operated</span>
+            </span>
+          </div>
 
         {/* Sticky Navigation Header */}
         <Navbar />
@@ -79,12 +105,40 @@ export default function RootLayout({
         <footer className="site-footer">
           <div className="footer-grid">
             <div>
-              <p className="brand-name" style={{ color: "#ffffff" }}>
-                TRADECY <span className="brand-accent">INC.</span>
+              <p
+                style={{
+                  fontSize: "1.45rem",
+                  fontWeight: 800,
+                  letterSpacing: "0.06em",
+                  color: "#ffffff",
+                  lineHeight: 1.1,
+                }}
+              >
+                TRADECY
               </p>
-              <p className="card-text" style={{ color: "#94a3b8" }}>
-                Residential and commercial renovations across London, Ontario and
-                surrounding areas.
+              <p
+                style={{
+                  marginTop: "6px",
+                  fontSize: "0.72rem",
+                  fontWeight: 700,
+                  letterSpacing: "0.18em",
+                  textTransform: "uppercase",
+                  color: "var(--accent-light)",
+                }}
+              >
+                Design • Build • Renovate
+              </p>
+              <p
+                style={{
+                  marginTop: "14px",
+                  fontSize: "0.9rem",
+                  lineHeight: 1.65,
+                  color: "#a8b3cf",
+                  maxWidth: "280px",
+                }}
+              >
+                Architectural design-build home renovations serving London, Ontario and
+                surrounding communities since 2010.
               </p>
             </div>
 

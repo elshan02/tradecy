@@ -40,7 +40,7 @@ export default async function GoogleReviews() {
           "X-Goog-Api-Key": apiKey,
           "X-Goog-FieldMask": "rating,userRatingCount,googleMapsUri,reviews",
         },
-        next: { revalidate: 86400 }, // Cache for 24 hours (~30 API calls/month)
+        next: { revalidate: 3600 }, // Cache for 1 hour (~30 API calls/month)
       }
     );
 
