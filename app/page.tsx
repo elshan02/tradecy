@@ -1,7 +1,9 @@
 import { Suspense } from "react";
 import Link from "next/link";
+
 import GoogleReviews from "@/components/GoogleReviews";
 import QuoteForm from "@/components/QuoteForm";
+import HomeFaq from "@/components/HomeFaq";
 
 const SERVICES = [
   {
@@ -234,6 +236,8 @@ export default function HomePage() {
           </Suspense>
         </div>
       </section>
+      {/* 6. FAQ Accordion */}
+      <HomeFaq />
     </div>
   );
 }

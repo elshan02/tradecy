@@ -46,6 +46,13 @@ const localBusinessJsonLd = {
     addressCountry: "CA",
   },
   areaServed: ["London, Ontario", "Byron", "Masonville", "Oakridge", "Wortley Village", "Hyde Park", "St. Thomas"],
+  sameAs: [
+    "https://www.instagram.com/londonrenovations.tradecy/",
+    "https://www.facebook.com/people/Tradecy-Design-and-Build-Handyman-Services/61577970082390/",
+    "https://ca.nextdoor.com/pages/tradecy-inc/",
+    "https://helpy.ca/listing/tradecy-basement-renovations-london-on/",
+    "https://www.homestars.com/profile/tradecy-inc",
+  ],
 };
 
 export default function RootLayout({
@@ -114,7 +121,7 @@ export default function RootLayout({
                   lineHeight: 1.1,
                 }}
               >
-                TRADECY
+                TRADECY <span className="brand-accent">INC.</span>
               </p>
               <p
                 style={{
@@ -140,8 +147,66 @@ export default function RootLayout({
                 Architectural design-build home renovations serving London, Ontario and
                 surrounding communities since 2010.
               </p>
-            </div>
 
+              {/* Social Media & Local Profile Icons */}
+              <div className="footer-socials" aria-label="Tradecy Inc. Social Media">
+                {/* Instagram */}
+                <a
+                  href="https://www.instagram.com/londonrenovations.tradecy/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Tradecy Inc. on Instagram"
+                  title="Instagram"
+                  className="social-icon-link"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </a>
+
+                {/* Facebook */}
+                <a
+                  href="https://www.facebook.com/people/Tradecy-Design-and-Build-Handyman-Services/61577970082390/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Tradecy Inc. on Facebook"
+                  title="Facebook"
+                  className="social-icon-link"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                  </svg>
+                </a>
+
+                {/* Nextdoor */}
+                <a
+                  href="https://ca.nextdoor.com/pages/tradecy-inc/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Tradecy Inc. on Nextdoor"
+                  title="Nextdoor"
+                  className="social-icon-link"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 3L2 10.5l1.6 2.1 1.4-1.05V20h5v-5.2c0-1.1.9-2 2-2s2 .9 2 2V20h5v-8.45l1.4 1.05 1.6-2.1L12 3z" />
+                  </svg>
+                </a>
+
+                {/* Helpy */}
+                <a
+                  href="https://helpy.ca/listing/tradecy-basement-renovations-london-on/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Tradecy Inc. on Helpy"
+                  title="Helpy"
+                  className="social-icon-link social-icon-pill"
+                >
+                  <span>Helpy</span>
+                </a>
+              </div>
+            </div>
             <div>
               <h2 className="footer-heading">Services</h2>
               <ul className="footer-list">
