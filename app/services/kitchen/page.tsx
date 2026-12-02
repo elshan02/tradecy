@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import ServiceReviews, { type ManualReview } from "@/components/ServiceReviews";
+import PhotoGallery, { type GalleryPhoto } from "@/components/PhotoGallery";
 
 export const metadata: Metadata = {
   title: "Kitchen Renovations in London, Ontario",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "/services/kitchen",
   },
 };
+
 
 const kitchenReviews: ManualReview[] = [
   {
@@ -32,6 +34,24 @@ const kitchenReviews: ManualReview[] = [
   //   text: "[Paste a third kitchen renovation review from Google Maps here]",
   // }
   
+];
+
+const kitchenPhotos: GalleryPhoto[] = [
+  {
+    src: "/projects/kitchen/kitchenpic-1.webp",
+    alt: "Modern kitchen renovation in London, ON by Tradecy Inc.",
+    caption: "Modern Kitchen Makeover",
+  },
+  {
+    src: "/projects/kitchen/kitchenpic-2.webp",
+    alt: "Custom kitchen cabinetry and quartz countertop remodel in London, Ontario",
+    caption: "Custom Cabinetry & Quartz Countertops",
+  },
+  {
+    src: "/projects/kitchen/kitchenpic-3.webp",
+    alt: "Kitchen island renovation with pendant lighting in London, ON by Tradecy Inc.",
+    caption: "Kitchen Island & Pendant Lighting",
+  },
 ];
 
 const KitchenSchemaJsonLd = {
@@ -79,13 +99,7 @@ export default function KitchenPage() {
         {/* 2. Kitchen Photo Gallery Skeleton */}
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Kitchen Project Gallery</h2>
-          <div className="grid-3">
-            {[1, 2, 3, 4, 5, 6].map((item) => (
-              <div key={item} className="gallery-box">
-                [Kitchen Photo {item} + Alt Text]
-              </div>
-            ))}
-          </div>
+          <PhotoGallery photos={kitchenPhotos} />
         </div>
 
         {/* 3. Imported Kitchen Reviews Placeholder */}

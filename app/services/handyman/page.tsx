@@ -5,11 +5,62 @@ import ServiceReviews, { type ManualReview } from "@/components/ServiceReviews";
 export const metadata: Metadata = {
   title: "Handyman Services & Home Repairs in London, Ontario",
   description:
-    "Dependable handyman services and home repairs in London, ON by Tradecy Inc. Drywall patching, baseboards, door framing, water-damage repairs, fixtures, and trim carpentry.",
+    "Reliable handyman services in London, ON by Tradecy Inc. TV mounting, curtain rods & blinds, drywall patching, baseboards, door framing, fixture swaps, and home repairs.",
   alternates: {
     canonical: "/services/handyman",
   },
 };
+
+const HANDYMAN_SERVICES = [
+  {
+    title: "TV Mounting & Wall Installations",
+    description:
+      "Secure, level TV wall mounting into studs or masonry, floating shelves, mirrors, heavy artwork, and concealed cord tidying.",
+  },
+  {
+    title: "Curtain Rods, Blinds & Hardware",
+    description:
+      "Precise measurement and installation of curtain rods, window blinds, closet organizers, towel bars, and door hardware.",
+  },
+  {
+    title: "Drywall Patching & Touch-Ups",
+    description:
+      "Seamless patching for drywall holes, ceiling repairs, nail pops, water-damage stains, sanding, priming, and paint touch-ups.",
+  },
+  {
+    title: "Doors, Baseboards & Trim Carpentry",
+    description:
+      "Replacing water-damaged baseboards and door framing, adjusting sticking interior doors, installing casings, and repairing trim.",
+  },
+  {
+    title: "Faucets, Light Fixtures & Caulking",
+    description:
+      "Swapping outdated light fixtures, bathroom faucets, showerheads, vanity hardware, and re-caulking tubs, sinks, and showers.",
+  },
+  {
+    title: "General Home Maintenance & Repairs",
+    description:
+      "Furniture assembly, weatherstripping, squeaky floor fixes, minor exterior repairs, and punch-list items before selling or moving in.",
+  },
+];
+
+const HANDYMAN_STEPS = [
+  {
+    step: "01",
+    title: "Send Your Task List",
+    text: "Tell us what needs fixing or installing—whether it's one TV mount or a full list of small home repairs around your London home.",
+  },
+  {
+    step: "02",
+    title: "Upfront, Fair Pricing",
+    text: "We give you a clear estimate and arrival window with no surprise add-ons, bringing the right anchors, fasteners, and tools.",
+  },
+  {
+    step: "03",
+    title: "Clean, Level & Built to Hold",
+    text: "Everything is aligned properly, secured safely, and left spotless—with full floor protection and clean-up before we leave.",
+  },
+];
 
 const handymanReviews: ManualReview[] = [
   {
@@ -54,7 +105,7 @@ const HandymanSchemaJsonLd = {
     name: "London, Ontario",
   },
   description:
-    "Reliable handyman services in London, Ontario including drywall repair, baseboard and trim replacement, door framing, caulking, light fixtures, and general home maintenance.",
+    "Reliable handyman services in London, Ontario including TV mounting, curtain rods and blinds, drywall repair, baseboards, door framing, and general home maintenance.",
 };
 
 export default function HandymanPage() {
@@ -66,31 +117,52 @@ export default function HandymanPage() {
           __html: JSON.stringify(HandymanSchemaJsonLd),
         }}
       />
+
       <div className="container">
+        {/* 1. SEO Header & Intro */}
         <header>
           <span className="eyebrow">Handyman &amp; Home Repairs — London, ON</span>
           <h1 className="page-title">
             Reliable Handyman Services in London, Ontario
           </h1>
           <p className="lead-text">
-            Need smaller home repairs done right the first time? Tradecy Inc.
-            handles drywall patching, water-damage framing and baseboard
-            replacement, interior door adjustments, trim carpentry, caulking,
-            and fixture installations across London, Ontario.
+            Need home repairs or installations handled cleanly and safely?
+            Tradecy Inc. provides dependable handyman services across London,
+            Ontario—from TV wall mounting, blinds, and curtain rods to drywall
+            patching, trim carpentry, and everyday home maintenance.
           </p>
         </header>
 
+        {/* 2. What We Handle (High-SEO Replacement for Empty Gallery) */}
         <div style={{ marginTop: "48px" }}>
-          <h2 className="section-title">Handyman Project Gallery</h2>
+          <h2 className="section-title">Handyman Services We Offer</h2>
           <div className="grid-3">
-            {[1, 2, 3, 4, 5, 6].map((item) => (
-              <div key={item} className="gallery-box">
-                [Handyman Photo {item} + Alt Text]
+            {HANDYMAN_SERVICES.map((item) => (
+              <div key={item.title} className="card">
+                <h3 className="card-title">{item.title}</h3>
+                <p className="card-text">{item.description}</p>
               </div>
             ))}
           </div>
         </div>
 
+        {/* 3. How Our Handyman Visits Work */}
+        <div style={{ marginTop: "56px" }}>
+          <h2 className="section-title">How It Works</h2>
+          <div className="grid-3">
+            {HANDYMAN_STEPS.map((item) => (
+              <div key={item.step} className="card">
+                <div>
+                  <span className="service-num">{item.step}</span>
+                  <h3 className="card-title">{item.title}</h3>
+                  <p className="card-text">{item.text}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* 4. Handyman Reviews */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">
             What London, Ontario Homeowners Say About Our Handyman Services
@@ -101,13 +173,14 @@ export default function HandymanPage() {
           />
         </div>
 
+        {/* 5. CTA Banner */}
         <div className="cta-banner">
           <div>
             <h2 className="card-title" style={{ color: "#ffffff" }}>
-              Need a Handyman in London, ON?
+              Need a Reliable Handyman in London, ON?
             </h2>
             <p className="card-text" style={{ color: "#cbd5e1" }}>
-              Contact Tradecy Inc. at 226-224-5070 for a free estimate.
+              Contact Tradecy Inc. at 226-224-5070 for a quick quote.
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">

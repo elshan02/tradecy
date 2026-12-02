@@ -70,7 +70,6 @@ export default function AboutPage() {
       <section className="about-section">
         <div className="container about-split">
           <div className="about-image-wrap">
-            {/* Save your kitchen design/sketch photo as public/about-history.jpg */}
             <Image
               src="/about-history.jpg"
               alt="Kitchen design blending realistic and sketched elements with a central island and hanging lights by Tradecy Inc."
@@ -133,9 +132,8 @@ export default function AboutPage() {
       <section className="about-section about-section-alt">
         <div className="container about-split about-split-reverse">
           <div className="about-image-wrap">
-            {/* Save Asir & Cansu's team photo as public/about-team.jpg */}
             <Image
-              src="/about-team.jpg"
+              src="/about-team.webp"
               alt="Asir and Cansu, Founders of Tradecy Design • Build • Renovate in London, Ontario"
               width={640}
               height={480}

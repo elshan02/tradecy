@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import PhotoGallery, { type GalleryPhoto } from "@/components/PhotoGallery";
+
 export const metadata: Metadata = {
   title: "Laundry Room & Mudroom Renovations in London, Ontario",
   description:
@@ -9,6 +11,24 @@ export const metadata: Metadata = {
     canonical: "/services/laundry",
   },
 };
+
+const laundryPhotos: GalleryPhoto[] = [
+  {
+    src: "/projects/laundry/laundrypic-1.png",
+    alt: "Custom laundry room renovation with upper and lower storage cabinets in London, Ontario by Tradecy Inc.",
+    caption: "Custom Laundry Room Cabinets",
+  },
+  {
+    src: "/projects/laundry/laundrypic-2.jpg",
+    alt: "Laundry room remodel with butcher-block folding counter and utility sink in London, ON by Tradecy Inc.",
+    caption: "Butcher-Block Folding Counter & Utility Sink",
+  },
+  {
+    src: "/projects/laundry/laundrypic-3.jpg",
+    alt: "Mudroom renovation with built-in bench and waterproof tile flooring in London, Ontario by Tradecy Inc.",
+    caption: "Mudroom Bench & Waterproof Tile Flooring",
+  },
+];
 
 const LaundrySchemaJsonLd = {
   "@context": "https://schema.org",
@@ -55,13 +75,7 @@ export default function LaundryPage() {
 
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Laundry Room Project Gallery</h2>
-          <div className="grid-3">
-            {[1, 2, 3, 4, 5, 6].map((item) => (
-              <div key={item} className="gallery-box">
-                [Laundry Room Photo {item} + Alt Text]
-              </div>
-            ))}
-          </div>
+          <PhotoGallery photos={laundryPhotos} />
         </div>
 
         <div className="cta-banner">

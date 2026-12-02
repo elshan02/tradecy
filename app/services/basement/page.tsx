@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import ServiceReviews, { type ManualReview } from "@/components/ServiceReviews";
+import PhotoGallery, { type GalleryPhoto } from "@/components/PhotoGallery";
 
 export const metadata: Metadata = {
   title: "Basement Renovations in London, Ontario",
@@ -11,6 +12,24 @@ export const metadata: Metadata = {
     canonical: "/services/basement",
   },
 };
+
+const basementPhotos: GalleryPhoto[] = [
+  {
+    src: "/projects/basement/basementpic-1.webp",
+    alt: "Finished basement with family rec room and wet bar in London, Ontario by Tradecy Inc.",
+    caption: "Family Rec Room & Wet Bar",
+  },
+  {
+    src: "/projects/basement/basementpic-2.webp",
+    alt: "Basement finishing with home gym and storage area in London, ON by Tradecy Inc.",
+    caption: "Home Gym & Storage",
+  },
+  {
+    src: "/projects/basement/basementpic-3.webp",
+    alt: "Basement renovation with 3-piece bathroom and bedroom in London, Ontario by Tradecy Inc.",
+    caption: "3-Piece Bathroom & Bedroom",
+  },
+];
 
 const basementReviews: ManualReview[] = [
   {
@@ -65,13 +84,7 @@ export default function BasementPage() {
 
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Basement Project Gallery</h2>
-          <div className="grid-3">
-            {[1, 2, 3, 4, 5, 6].map((item) => (
-              <div key={item} className="gallery-box">
-                [Basement Photo {item} + Alt Text]
-              </div>
-            ))}
-          </div>
+          <PhotoGallery photos={basementPhotos} />
         </div>
 
         <div className="cta-banner">
