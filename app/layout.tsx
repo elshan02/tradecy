@@ -182,7 +182,7 @@ export default function RootLayout({
 
                 {/* Nextdoor */}
                 <a
-                  href="https://ca.nextdoor.com/pages/tradecy-inc/"
+                  href="https://ca.nextdoor.com/pages/tradecy-design-build-handyman-services-london-ontario/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Tradecy Inc. on Nextdoor"
