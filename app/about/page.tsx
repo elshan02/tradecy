@@ -28,7 +28,7 @@ const aboutSchemaJsonLd = {
       streetAddress: "2491 Tokala Trail",
       addressLocality: "London",
       addressRegion: "ON",
-      postalCode: "N6G 0L7",
+      postalCode: "N6G 0X1",
       addressCountry: "CA",
     },
     founder: [

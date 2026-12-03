@@ -49,7 +49,7 @@ const localBusinessJsonLd = {
   sameAs: [
     "https://www.instagram.com/londonrenovations.tradecy/",
     "https://www.facebook.com/people/Tradecy-Design-and-Build-Handyman-Services/61577970082390/",
-    "https://ca.nextdoor.com/pages/tradecy-inc/",
+    "https://ca.nextdoor.com/pages/tradecy-design-build-handyman-services-london-ontario/",
     "https://helpy.ca/listing/tradecy-basement-renovations-london-on/",
     "https://www.homestars.com/profile/tradecy-inc",
   ],
@@ -225,7 +225,7 @@ export default function RootLayout({
             <div>
               <h2 className="footer-heading">Contact Tradecy Inc.</h2>
               <ul className="footer-list">
-                <li>2491 Tokala Trail, London, ON N6G 0L7</li>
+                <li>2491 Tokala Trail, London, ON N6G 0X1</li>
                 <li><a href="tel:+12262245070">226-224-5070</a></li>
                 <li><a href="mailto:tradecycanada@gmail.com">tradecycanada@gmail.com</a></li>
               </ul>
