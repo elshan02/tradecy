@@ -101,7 +101,7 @@ export default function PaintingPage() {
       />
 
       <div className="container">
-        {/* 1. SEO Header & Intro */}
+        {/* SEO Header & Intro */}
         <header>
           <span className="eyebrow">Interior &amp; Exterior Painting — London, ON</span>
           <h1 className="page-title">
@@ -115,7 +115,7 @@ export default function PaintingPage() {
           </p>
         </header>
 
-        {/* 2. What We Paint (High-SEO Replacement for Empty Gallery) */}
+        {/* What We Paint (High-SEO Replacement for Empty Gallery) */}
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">What We Paint</h2>
           <div className="grid-3">
@@ -128,7 +128,7 @@ export default function PaintingPage() {
           </div>
         </div>
 
-        {/* 3. Our Prep & Finish Standards */}
+        {/* Our Prep & Finish Standards */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">Our Prep &amp; Painting Process</h2>
           <div className="grid-3">
@@ -144,7 +144,7 @@ export default function PaintingPage() {
           </div>
         </div>
 
-        {/* 4. Painting Reviews */}
+        {/* Painting Reviews */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">
             What London, Ontario Homeowners Say About Our Painting Services
@@ -155,7 +155,7 @@ export default function PaintingPage() {
           />
         </div>
 
-        {/* 5. CTA Banner */}
+        {/* CTA Banner */}
         <div className="cta-banner">
           <div>
             <h2 className="card-title" style={{ color: "#ffffff" }}>

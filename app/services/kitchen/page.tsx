@@ -83,7 +83,7 @@ export default function KitchenPage() {
       }}
       />
       <div className="container">
-        {/* 1. SEO Header & Intro */}
+        {/* SEO Header & Intro */}
         <header>
           <span className="eyebrow">Kitchen Remodeling — London, ON</span>
           <h1 className="page-title">
@@ -96,13 +96,13 @@ export default function KitchenPage() {
           </p>
         </header>
 
-        {/* 2. Kitchen Photo Gallery Skeleton */}
+        {/* Kitchen Photo Gallery Skeleton */}
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Kitchen Project Gallery</h2>
           <PhotoGallery photos={kitchenPhotos} />
         </div>
 
-        {/* 3. Imported Kitchen Reviews Placeholder */}
+        {/* Imported Kitchen Reviews Placeholder */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">
             What London, Ontario Homeowners Say About Our Kitchen Renovations
@@ -113,7 +113,7 @@ export default function KitchenPage() {
           />
         </div>
 
-        {/* 4. CTA Banner */}
+        {/* CTA Banner */}
         <div className="cta-banner">
           <div>
             <h2 className="card-title" style={{ color: "#ffffff" }}>

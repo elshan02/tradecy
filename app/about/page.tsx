@@ -66,7 +66,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Section 1: Our History */}
+      {/* Our History */}
       <section className="about-section">
         <div className="container about-split">
           <div className="about-image-wrap">
@@ -128,7 +128,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Section 2: Our Team */}
+      {/* Our Team */}
       <section className="about-section about-section-alt">
         <div className="container about-split about-split-reverse">
           <div className="about-image-wrap">

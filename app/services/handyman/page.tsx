@@ -119,7 +119,7 @@ export default function HandymanPage() {
       />
 
       <div className="container">
-        {/* 1. SEO Header & Intro */}
+        {/* SEO Header & Intro */}
         <header>
           <span className="eyebrow">Handyman &amp; Home Repairs — London, ON</span>
           <h1 className="page-title">
@@ -133,7 +133,7 @@ export default function HandymanPage() {
           </p>
         </header>
 
-        {/* 2. What We Handle (High-SEO Replacement for Empty Gallery) */}
+        {/* What We Handle */}
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Handyman Services We Offer</h2>
           <div className="grid-3">
@@ -146,7 +146,7 @@ export default function HandymanPage() {
           </div>
         </div>
 
-        {/* 3. How Our Handyman Visits Work */}
+        {/* How Our Handyman Visits Work */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">How It Works</h2>
           <div className="grid-3">
@@ -162,7 +162,7 @@ export default function HandymanPage() {
           </div>
         </div>
 
-        {/* 4. Handyman Reviews */}
+        {/* Handyman Reviews */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">
             What London, Ontario Homeowners Say About Our Handyman Services
@@ -173,7 +173,7 @@ export default function HandymanPage() {
           />
         </div>
 
-        {/* 5. CTA Banner */}
+        {/* CTA Banner */}
         <div className="cta-banner">
           <div>
             <h2 className="card-title" style={{ color: "#ffffff" }}>
