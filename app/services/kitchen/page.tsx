@@ -91,9 +91,17 @@ export default function KitchenPage() {
           </h1>
           <p className="lead-text">
             Tradecy Inc. designs and builds custom kitchens across London,
-            Ontario—from open-concept wall removals and custom cabinetry to
+            Ontario from open-concept wall removals and custom cabinetry to
             quartz countertops, tile backsplashes, islands, and lighting.
           </p>
+          <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
         </header>
 
         {/* Kitchen Photo Gallery Skeleton */}
@@ -124,7 +132,7 @@ export default function KitchenPage() {
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">
-            Request a Quote
+            Get a Free Quote
           </Link>
         </div>
       </div>

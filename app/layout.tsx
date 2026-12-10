@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import MobileStickyBar from "@/components/MobileStickyBar";
 
 import "./globals.css";
 
@@ -236,6 +237,9 @@ export default function RootLayout({
             © 2026 Tradecy Inc. All rights reserved. London, Ontario.
           </div>
         </footer>
+
+        {/* Mobile Sticky Bar */}
+        <MobileStickyBar />
       </body>
     </html>
   );

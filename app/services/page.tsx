@@ -74,6 +74,14 @@ export default function ServicesPage() {
           Tradecy Inc. provides complete design, build, and remodeling services
           for homeowners across London, Ontario and surrounding communities.
         </p>
+        <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
 
         <div className="grid-2">
           {ALL_SERVICES.map((service) => (

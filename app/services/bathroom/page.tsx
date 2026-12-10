@@ -102,7 +102,7 @@ export default function BathroomPage() {
       />
 
       <div className="container">
-        {/* 1. SEO Header & Intro */}
+        {/* SEO Header & Intro */}
         <header>
           <span className="eyebrow">Bathroom Remodeling — London, ON</span>
           <h1 className="page-title">
@@ -114,15 +114,23 @@ export default function BathroomPage() {
             tiling, freestanding tubs, double vanities, and heated floors in
             London, ON.
           </p>
+          <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
         </header>
 
-        {/* 2. Bathroom Photo Gallery */}
+        {/* Bathroom Photo Gallery */}
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Bathroom Project Gallery</h2>
           <PhotoGallery photos={bathroomPhotos} />
         </div>
 
-        {/* 3. Bathroom Reviews */}
+        {/* Bathroom Reviews */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">
             What London, Ontario Homeowners Say About Our Bathroom Renovations
@@ -133,7 +141,7 @@ export default function BathroomPage() {
           />
         </div>
 
-        {/* 4. CTA Banner */}
+        {/* CTA Banner */}
         <div className="cta-banner">
           <div>
             <h2 className="card-title" style={{ color: "#ffffff" }}>
@@ -144,7 +152,7 @@ export default function BathroomPage() {
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">
-            Request a Quote
+            Get a Free Quote
           </Link>
         </div>
       </div>

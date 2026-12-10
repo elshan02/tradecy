@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Custom Decks & Fences in London, Ontario",
   description:
     "Custom wood and composite decks, privacy fences, pergolas, porch rebuilds, and deep frost-line footings in London, Ontario built by Tradecy Inc.",
-  alternates: {
+  alternates: { 
     canonical: "/services/decks-fences",
   },
 };
@@ -91,7 +91,7 @@ export default function DeckFencesPage() {
       />
 
       <div className="container">
-        {/* 1. SEO Header & Intro */}
+        {/* SEO Header & Intro */}
         <header>
           <span className="eyebrow">Decks &amp; Fences — London, ON</span>
           <h1 className="page-title">
@@ -103,9 +103,17 @@ export default function DeckFencesPage() {
             pressure-treated, cedar, and composite decks, railings, stairs,
             pergolas, front porches, and privacy fences across London, Ontario.
           </p>
+          <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
         </header>
 
-        {/* 2. What We Build */}
+        {/* What We Build */}
         <div style={{ marginTop: "48px" }}>
           <h2 className="section-title">Deck &amp; Fence Services</h2>
           <div className="grid-3">
@@ -118,7 +126,7 @@ export default function DeckFencesPage() {
           </div>
         </div>
 
-        {/* 3. How We Build */}
+        {/* How We Build */}
         <div style={{ marginTop: "56px" }}>
           <h2 className="section-title">Our Deck &amp; Fence Build Process</h2>
           <div className="grid-3">
@@ -134,7 +142,7 @@ export default function DeckFencesPage() {
           </div>
         </div>
 
-        {/* 4. CTA Banner */}
+        {/* CTA Banner */}
         <div className="cta-banner">
           <div>
             <h2 className="card-title" style={{ color: "#ffffff" }}>
@@ -145,7 +153,7 @@ export default function DeckFencesPage() {
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">
-            Request a Quote
+            Get a Free Quote
           </Link>
         </div>
       </div>

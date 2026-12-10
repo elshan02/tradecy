@@ -71,6 +71,14 @@ export default function LaundryPage() {
             laundry sinks, durable waterproof tile or LVP flooring, and built-in
             entry benches.
           </p>
+          <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
         </header>
 
         <div style={{ marginTop: "48px" }}>
@@ -88,7 +96,7 @@ export default function LaundryPage() {
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">
-            Request a Quote
+            Get a Free Quote
           </Link>
         </div>
       </div>

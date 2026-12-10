@@ -131,6 +131,14 @@ export default function HandymanPage() {
             Ontario—from TV wall mounting, blinds, and curtain rods to drywall
             patching, trim carpentry, and everyday home maintenance.
           </p>
+          <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
         </header>
 
         {/* What We Handle */}
@@ -184,7 +192,7 @@ export default function HandymanPage() {
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">
-            Request a Quote
+            Get a Free Quote
           </Link>
         </div>
       </div>

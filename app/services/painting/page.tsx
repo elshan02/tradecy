@@ -113,6 +113,14 @@ export default function PaintingPage() {
             across London, Ontario—from drywall patching and crisp interior trim
             to garage doors, siding, and exterior wood staining.
           </p>
+          <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
         </header>
 
         {/* What We Paint (High-SEO Replacement for Empty Gallery) */}
@@ -166,7 +174,7 @@ export default function PaintingPage() {
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">
-            Request a Quote
+            Get a Free Quote
           </Link>
         </div>
       </div>

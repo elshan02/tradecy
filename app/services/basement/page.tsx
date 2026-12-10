@@ -80,6 +80,14 @@ export default function BasementPage() {
             barriers, drywall, recessed pot lights, luxury vinyl plank flooring,
             3-piece basement bathrooms, and custom family rec rooms.
           </p>
+          <div className="button-group">
+            <Link href="/#free-estimate" className="btn-primary">
+              Get a Free Quote
+            </Link>
+            <a href="tel:+12262245070" className="btn-outline">
+              Call 226-224-5070
+            </a>
+          </div>
         </header>
 
         <div style={{ marginTop: "48px" }}>
@@ -97,7 +105,7 @@ export default function BasementPage() {
             </p>
           </div>
           <Link href="/#free-estimate" className="btn-primary">
-            Request a Quote
+            Get a Free Quote
           </Link>
         </div>
       </div>

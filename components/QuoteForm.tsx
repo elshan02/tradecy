@@ -2,6 +2,18 @@
 
 import { useState, type FormEvent, type ChangeEvent } from "react";
 
+const SERVICE_OPTIONS = [
+  "Kitchen Renovation",
+  "Bathroom Renovation",
+  "Basement Finishing / Renovation",
+  "Laundry Room / Mudroom",
+  "Handyman Services",
+  "Interior / Exterior Painting",
+  "Decks & Fences",
+  "Full Home / Multiple Rooms",
+  "Other",
+];
+
 function formatPhoneNumber(raw: string): string {
   // Keep digits only; strip leading country code "1" if 11 digits entered
   let digits = raw.replace(/\D/g, "");
@@ -58,9 +70,10 @@ export default function QuoteForm() {
       return;
     }
 
+    const selectedService = String(formData.get("service") || "Renovation");
     formData.set("phone", phone);
     formData.append("access_key", accessKey);
-    formData.append("subject", "New Free Renovation Quote Request — Tradecy.ca");
+    formData.append("subject", `New Free Quote Request (${selectedService}) — Tradecy.ca`);
     formData.append("from_name", "Tradecy.ca Website");
 
     try {
@@ -136,19 +149,33 @@ export default function QuoteForm() {
         className="form-input"
       />
 
+      <select
+        name="service"
+        required
+        defaultValue=""
+        aria-label="Select a service"
+        className="form-input form-select full-span"
+      >
+        <option value="" disabled>
+          Select a Service *
+        </option>
+        {SERVICE_OPTIONS.map((service) => (
+          <option key={service} value={service}>
+            {service}
+          </option>
+        ))}
+      </select>
+
       <textarea
         name="message"
         rows={3}
-        placeholder="Briefly describe your project..."
+        placeholder="Briefly describe your project... *"
         required
         className="form-textarea full-span"
       />
 
       {phoneError && (
-        <p
-          className="full-span"
-          style={{ color: "#f87171", fontSize: "0.86rem", fontWeight: 600 }}
-        >
+        <p className="form-feedback form-feedback-error full-span">
           {phoneError}
         </p>
       )}
@@ -158,23 +185,23 @@ export default function QuoteForm() {
         disabled={status === "sending"}
         className="btn-primary full-span"
       >
-        {status === "sending" ? "Sending..." : "Request Free Quote"}
+        {status === "sending" ? "Sending..." : "Get a Free Quote"}
       </button>
 
       {status === "success" && (
         <p
-          className="full-span"
-          style={{ color: "#4ade80", fontSize: "0.9rem", fontWeight: 600 }}
+          role="status"
+          className="form-feedback form-feedback-success full-span"
         >
-          ✓ Thank you! Your quote request has been sent. We&apos;ll get back to
-          you shortly.
+          ✓ Thank you! Your quote request has been received. Our team will get
+          back to you shortly, or call us at 226-224-5070.
         </p>
       )}
 
       {status === "error" && (
         <p
-          className="full-span"
-          style={{ color: "#f87171", fontSize: "0.9rem", fontWeight: 600 }}
+          role="alert"
+          className="form-feedback form-feedback-error full-span"
         >
           {errorMessage}
         </p>
