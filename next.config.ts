@@ -51,6 +51,47 @@ const nextConfig: NextConfig = {
         destination: "/services",
         permanent: true,
       },
+      // Safety-net aliases for common old links
+      {
+        source: "/about-us",
+        destination: "/about",
+        permanent: true,
+      },
+      {
+        source: "/contact",
+        destination: "/#free-estimate",
+        permanent: true,
+      },
+      {
+        source: "/contact-us",
+        destination: "/#free-estimate",
+        permanent: true,
+      },
+      {
+        source: "/gallery",
+        destination: "/projects",
+        permanent: true,
+      },
+      {
+        source: "/portfolio",
+        destination: "/projects",
+        permanent: true,
+      },
+      {
+        source: "/laundry",
+        destination: "/services/laundry",
+        permanent: true,
+      },
+      {
+        source: "/handyman",
+        destination: "/services/handyman",
+        permanent: true,
+      },
+      {
+        source: "/painting",
+        destination: "/services/painting",
+        permanent: true,
+      },
     ];
   },
 };

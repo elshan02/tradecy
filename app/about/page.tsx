@@ -4,7 +4,7 @@ import Image from "next/image";
 import "./about.css";
 
 export const metadata: Metadata = {
-  title: "About Tradecy Inc. | London, ON Renovation Contractors",
+  title: "About Us - Home Renovation Contractors",
   description:
     "Meet Asir and Cansu at Tradecy Design • Build • Renovate. Home renovation experts in London, Ontario delivering kitchen, bathroom, basement, and full home upgrades since 2010.",
   alternates: {

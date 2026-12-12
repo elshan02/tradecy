@@ -27,6 +27,30 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  openGraph: {
+    type: "website",
+    locale: "en_CA",
+    url: "https://tradecy.ca",
+    siteName: "Tradecy Inc.",
+    title: "London Ontario Home Renovations & General Contractor | Tradecy Inc.",
+    description:
+      "Custom kitchens, bathrooms, finished basements, laundry rooms, painting, handyman services, and decks in London, Ontario. Call 226-224-5070 for a free quote.",
+    images: [
+      {
+        url: "/hero-bg.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Tradecy Inc. — Home Renovations in London, Ontario",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "London Ontario Home Renovations | Tradecy Inc.",
+    description:
+      "Custom kitchens, bathrooms, finished basements, painting, handyman, and decks in London, Ontario.",
+    images: ["/hero-bg.jpg"],
+  },
 };
 
 const localBusinessJsonLd = {
@@ -35,9 +59,15 @@ const localBusinessJsonLd = {
   "@id": "https://tradecy.ca/#organization",
   name: "Tradecy Inc.",
   alternateName: "Tradecy Design • Build • Renovate",
+  description:
+    "Architectural design-build home renovation and general contracting company serving London, Ontario and surrounding communities since 2010.",
   url: "https://tradecy.ca",
+  logo: "https://tradecy.ca/tradecy-logo.png",
+  image: "https://tradecy.ca/hero-bg.jpg",
   telephone: "+1-226-224-5070",
   email: "tradecycanada@gmail.com",
+  foundingDate: "2010",
+  priceRange: "$$",
   address: {
     "@type": "PostalAddress",
     streetAddress: "2491 Tokala Trail",
@@ -46,7 +76,15 @@ const localBusinessJsonLd = {
     postalCode: "N6G 0X1",
     addressCountry: "CA",
   },
-  areaServed: ["London, Ontario", "Byron", "Masonville", "Oakridge", "Wortley Village", "Hyde Park", "St. Thomas"],
+  areaServed: [
+    "London, Ontario",
+    "Byron",
+    "Masonville",
+    "Oakridge",
+    "Wortley Village",
+    "Hyde Park",
+    "St. Thomas",
+  ],
   sameAs: [
     "https://www.instagram.com/londonrenovations.tradecy/",
     "https://www.facebook.com/people/Tradecy-Design-and-Build-Handyman-Services/61577970082390/",
