@@ -78,8 +78,8 @@ const PROCESS_STEPS = [
 export default function HomePage() {
   return (
     <div>
-      {/* 1. Bright Architectural Hero with Red-Header Quote Card */}
-      <section id="free-estimate" className="hero-modern">
+      {/* Bright Architectural Hero with Red-Header Quote Card */}
+      <section className="hero-modern">
         <div className="container hero-grid">
           <div className="hero-content">
             <span className="hero-badge">

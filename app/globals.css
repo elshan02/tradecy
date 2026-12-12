@@ -28,6 +28,10 @@
   padding: 0;
 }
 
+html{
+  scroll-behavior: smooth;
+}
+
 html,
 body {
   min-height: 100%;
@@ -461,6 +465,7 @@ a {
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 20px 44px rgba(3, 19, 67, 0.1);
+  scroll-margin-top: 108px; 
 }
 
 .hero-form-header {
