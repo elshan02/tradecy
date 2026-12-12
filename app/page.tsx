@@ -111,7 +111,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="hero-form-card">
+          <div id="free-estimate" className="hero-form-card">
             <div className="hero-form-header">
               <h2 className="hero-form-title">Get a Free Renovation Quote</h2>
               <p className="hero-form-subtitle">
