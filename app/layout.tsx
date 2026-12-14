@@ -272,7 +272,14 @@ export default function RootLayout({
           </div>
 
           <div className="footer-bottom">
-            © 2026 Tradecy Inc. All rights reserved. London, Ontario.
+            © 2026 Tradecy Inc. All rights reserved. London, Ontario.{" "}
+            <span aria-hidden="true">•</span>{" "}
+            <Link
+              href="/privacy-policy"
+              style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}
+              >
+                Privacy Policy
+              </Link>
           </div>
         </footer>
 

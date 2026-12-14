@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent, type ChangeEvent } from "react";
+import Link from "next/link";
 
 const SERVICE_OPTIONS = [
   "Kitchen Renovation",
@@ -187,6 +188,25 @@ export default function QuoteForm() {
       >
         {status === "sending" ? "Sending..." : "Get a Free Quote"}
       </button>
+
+      <p
+        className="full-span"
+        style={{
+          fontSize: "0.78rem",
+          color: "var(--text-muted)",
+          textAlign: "center",
+          marginTop: "-4px",
+        }}
+      >
+        By submitting, you agree to our{" "}
+        <Link
+          href="/privacy-policy"
+          style={{ color: "var(--accent)", textDecoration: "underline" }}
+        >
+          Privacy Policy
+        </Link>
+        .
+      </p>
 
       {status === "success" && (
         <p
