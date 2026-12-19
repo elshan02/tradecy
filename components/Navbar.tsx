@@ -13,6 +13,8 @@ const SERVICE_LINKS = [
   { label: "Handyman", href: "/services/handyman" },
   { label: "Painting", href: "/services/painting" },
   { label: "Decks & Fences", href: "/services/decks-fences" },
+  { label: "Full Home", href: "/services/full-home" },
+  { label: "Commercial", href: "/services/commercial" },
 ];
 
 export default function Navbar() {

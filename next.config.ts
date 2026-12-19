@@ -38,17 +38,17 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/residential",
-        destination: "/services",
+        destination: "/services/full-home",
         permanent: true,
       },
       {
         source: "/residential-1",
-        destination: "/services",
+        destination: "/services/full-home",
         permanent: true,
       },
       {
         source: "/commercial",
-        destination: "/services",
+        destination: "/services/commercial",
         permanent: true,
       },
       // Safety-net aliases for common old links

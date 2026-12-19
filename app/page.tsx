@@ -55,6 +55,20 @@ const SERVICES = [
     description:
       "Pressure-treated, cedar, and composite decks, pergolas, porch rebuilds, and privacy fences.",
   },
+  {
+    num: "08",
+    title: "Full Home Renovations",
+    href: "/services/full-home",
+    description:
+      "Complete interior remodeling from open-concept layouts and structural framing to flooring, trim, and full-home finishes.",
+  },
+  {
+    num: "09",
+    title: "Commercial",
+    href: "/services/commercial",
+    description:
+      "On-schedule office build-outs, retail refreshes, clinics, and landlord tenant improvements built for heavy daily use.",
+  },
 ];
 
 const PROCESS_STEPS = [
@@ -91,8 +105,8 @@ export default function HomePage() {
             </h1>
             <p className="hero-subtitle">
               Tradecy Inc. designs, builds, and renovates custom kitchens,
-              bathrooms, finished basements, laundry rooms, decks, and home
-              upgrades built to last.
+              bathrooms, finished basements, laundry rooms, decks, full homes,
+              and commercial spaces built to last.
             </p>
 
             <ul className="hero-checklist">
@@ -125,7 +139,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. Bold Red Trust Ribbon */}
+      {/* Bold Red Trust Ribbon */}
       <section className="red-trust-strip" aria-label="Company Highlights">
         <div className="container trust-strip-grid">
           <div className="trust-stat">
@@ -147,7 +161,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. Numbered Services Grid */}
+      {/* Numbered Services Grid */}
       <section className="section">
         <div className="container">
           <div className="section-header-row">
@@ -184,7 +198,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Deep Navy Mission + 3-Step Process Band */}
+      {/* Deep Navy Mission + 3-Step Process Band */}
       <section className="process-band">
         <div className="container process-grid">
           <div>
@@ -220,7 +234,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Imported Google Reviews */}
+      {/* Imported Google Reviews */}
       <section id="google-reviews" className="section">
         <div className="container">
           <span className="eyebrow">Client Feedback</span>
@@ -236,7 +250,8 @@ export default function HomePage() {
           </Suspense>
         </div>
       </section>
-      {/* 6. FAQ Accordion */}
+
+      {/* FAQ Accordion */}
       <HomeFaq />
     </div>
   );
