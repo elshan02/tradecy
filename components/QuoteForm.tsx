@@ -12,6 +12,7 @@ const SERVICE_OPTIONS = [
   "Interior / Exterior Painting",
   "Decks & Fences",
   "Full Home / Multiple Rooms",
+  "Commercial Renovations",
   "Other",
 ];
 
@@ -150,22 +151,6 @@ export default function QuoteForm() {
         className="form-input"
       />
 
-      <select
-        name="service"
-        required
-        defaultValue=""
-        aria-label="Select a service"
-        className="form-input form-select full-span"
-      >
-        <option value="" disabled>
-          Select a Service *
-        </option>
-        {SERVICE_OPTIONS.map((service) => (
-          <option key={service} value={service}>
-            {service}
-          </option>
-        ))}
-      </select>
 
       <textarea
         name="message"
